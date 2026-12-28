@@ -54,7 +54,7 @@ Me chamo Abraão Nascimento Carvalho, tenho 32 anos. Atualmente, estou cursando 
     title="Next.js"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
+    src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/python/python-original.svg" 
 />
 <img 
     align="left" 
