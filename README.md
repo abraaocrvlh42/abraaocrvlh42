@@ -5,23 +5,6 @@
 Me chamo Abraão Nascimento Carvalho, tenho 32 anos. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Cruzeiro do Sul e faço curso de Administração com foco em Economia na Estácio. Sou apaixonado por tecnologia, matemática e finanças. Tenho como objetivo me tornar um profissinal que atue na área de dados no mercado financeiro.
 
 <p align="left">
-    <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/Larissakich?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/Larissakich?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/Larissakich?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
-
----
 
 ### 🤖 Linguagens e Tecnologias
 
