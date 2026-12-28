@@ -36,7 +36,7 @@ Me chamo Abraão Nascimento Carvalho, tenho 32 anos. Atualmente, estou cursando 
     align="left" 
     alt="TypeScript"
     title="TypeScript" 
-    width="80px" 
+    width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
 />
@@ -52,7 +52,7 @@ Me chamo Abraão Nascimento Carvalho, tenho 32 anos. Atualmente, estou cursando 
     align="left" 
     alt="Jupyter"
     title="Jupyter" 
-    width="30px" 
+    width="40px" 
     style="padding-right: 10px;" 
     src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/jupyter/jupyter-original-wordmark.svg" 
 />
@@ -60,7 +60,7 @@ Me chamo Abraão Nascimento Carvalho, tenho 32 anos. Atualmente, estou cursando 
     align="left" 
     alt="MySQL" 
     title="MySQL"
-    width="30px" 
+    width="40px" 
     style="padding-right: 10px;" 
     src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/mysql/mysql-original-wordmark.svg" 
 />
@@ -68,7 +68,7 @@ Me chamo Abraão Nascimento Carvalho, tenho 32 anos. Atualmente, estou cursando 
     align="left" 
     alt="Docker" 
     title="Dpcker"
-    width="30px" 
+    width="40px" 
     style="padding-right: 10px;" 
     src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/docker/docker-original.svg" 
 />
@@ -76,7 +76,7 @@ Me chamo Abraão Nascimento Carvalho, tenho 32 anos. Atualmente, estou cursando 
     align="left" 
     alt="AWS" 
     title="AWS"
-    width="30px" 
+    width="40px" 
     style="padding-right: 10px;" 
     src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/amazonwebservices/amazonwebservices-original.svg" 
 />
