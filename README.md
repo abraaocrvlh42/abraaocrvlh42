@@ -36,7 +36,7 @@ Me chamo Abraão Nascimento Carvalho, tenho 32 anos. Atualmente, estou cursando 
     align="left" 
     alt="TypeScript"
     title="TypeScript" 
-    width="30px" 
+    width="80px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
 />
